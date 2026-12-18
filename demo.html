@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery cutoff bar demo</title>
+<style>body{margin:0;font-family:system-ui,Arial,sans-serif}.promo-bar{background:#f2e6c9;padding:8px;text-align:center}main{padding:24px;max-width:640px;margin:auto}code{background:#eee;padding:1px 4px}</style>
+<script>
+  // Your own dates and texts. Times always with a time zone.
+  window.CUTOFF_BAR = { insertAfter: ".promo-bar", link: "#dates", allowPreview: true };  // preview only for the demo
+</script>
+<script src="cutoff-bar.js"></script>
+</head>
+<body>
+<div class="promo-bar">An existing promo bar, left as it is</div>
+<main>
+  <h1>Demo shop</h1>
+  <p>Open this file with one of these endings to see each stage:</p>
+  <ul>
+    <li><a href="?cutoff-preview=2027-12-10T12:00:00%2B01:00">10 Dec</a>: standard delivery still in time</li>
+    <li><a href="?cutoff-preview=2027-12-20T11:00:00%2B01:00">20 Dec, 11:00</a>: express only</li>
+    <li><a href="?cutoff-preview=2027-12-23T12:00:00%2B01:00">23 Dec</a>: deadline over</li>
+    <li><a href="?cutoff-preview=2027-12-28T12:00:00%2B01:00">28 Dec</a>: no bar at all</li>
+  </ul>
+  <h2 id="dates">Delivery dates</h2>
+  <p>Put the same dates here as in the bar, so the link lands on something.</p>
+</main>
+</body>
+</html>
